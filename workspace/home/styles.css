@@ -1,0 +1,28 @@
+.image {
+  width:300px;
+  height:200px;
+}
+.funfact {
+  font-style:italic;
+  margin-bottom: 15px;
+}
+.animal-image{
+  border: 1.5px solid #ddd;
+  width: 350px;
+  padding: 22px;
+  box-sizing:border-box;
+}
+.animal-description{
+  border: 1.5px solid #ddd;
+  width: 300px;
+  padding: 10px;
+  box-sizing:border-box;
+}
+span {font-weight:bold;}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+ul li {
+  padding: 2px;
+}
